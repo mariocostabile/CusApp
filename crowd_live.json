@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-02T20:02:08.571Z",
+  "lastUpdated": "2026-12-03T09:02:15.692Z",
   "placeName": "CUS Unical - Centro Universitario Sportivo Cosenza",
   "googleMapsUrl": "https://www.google.com/maps/place/CUS+Unical/@39.3576258,16.2169142,17z?hl=it",
-  "isLiveActive": false,
-  "currentPercent": 55,
-  "currentTypical": 55,
+  "isLiveActive": true,
+  "currentPercent": 15,
+  "currentTypical": 15,
   "comparisonStatus": "Consueto",
   "weeklyData": {
     "lunedi": {
@@ -401,7 +401,8 @@
           "level": "Molto Calmo",
           "color": "#10B981",
           "comparisonStatus": "Consueto",
-          "description": "Tranquillo e sgombro."
+          "description": "Tranquillo e sgombro.",
+          "isLive": true
         },
         {
           "hour": 11,
